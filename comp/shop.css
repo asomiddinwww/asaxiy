@@ -1,0 +1,195 @@
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    z-index: 9999999;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 1px 1px 30px -19px black;
+    background-color: white;
+}
+
+header .hed-container {
+    width: 1350px !important;
+    margin: 0 auto !important;
+    padding: 17px 0;
+}
+
+.login {
+    width: 200px;
+}
+.login img {
+    width: 16px !important;
+}
+
+header .logo img {
+    width: 445px !important;
+}
+.chat img{
+    width: 90px;
+    padding: 8px;
+    border-radius: 50px;
+    background-color: #006bff;
+}
+.chat {
+    width: 60px;
+    padding: 3px;
+    position: fixed;
+    background-color: #006aff5a;
+    display: flex;
+    border-radius: 50px;
+    bottom: 50px;
+    right: 50px;
+    z-index: 99999999;
+    border: 1px solid #1500ffa6;
+}
+.gov {
+    padding: 3px;
+    position: fixed;
+    background-color: #006aff5a;
+    display: flex;
+    z-index: 999999;
+    transition: all 0.2s;
+    border-radius: 50px;
+    bottom: 115px;
+    cursor: pointer;
+    right: 50px;
+}
+.search {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding-left: 7px;
+    padding-right: 10px;
+}
+
+.search .katalog {
+    width: 147px;
+    background-color: #006aff;
+    border-radius: 10px;
+    color: white;
+    font-size: 16px;
+    padding: 7px 4px;
+    font-weight: 600;
+}
+
+.search .katalog:hover {
+    background-color: #082ed4;
+    cursor: pointer;
+}
+
+.li-item-menu img {
+    width: 22px;
+}
+
+.searchs button {
+    height: 37px;
+    padding: 0 15px;
+    color: white;
+    border-radius: 0 7px 7px 0;
+    cursor: pointer;
+    font-size: 15px;
+    border: none;
+    background-color: #006aff;
+}
+
+.searchs input {
+    width: 380px;
+    border: none;
+    font-size: 13px;
+    color: #006aff;
+    outline: none;
+}
+
+.searchs {
+    display: flex;
+    align-items: center;
+    gap: 0.2rem;
+    padding-left: 10px;
+    border-radius: 10px;
+    border: 2px solid #006aff;
+}
+
+header .header-top {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+
+header .ul-menu {
+    display: flex;
+    align-items: center;
+    gap: 2.8rem;
+}
+
+.li-item-menu a {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    gap: 0.2rem;
+    font-size: 12px;
+}
+
+.li-item-menu a:hover {
+    color: #006aff;
+}
+
+.li-item-menu a img:hover {
+    color: #006aff;
+}
+
+header .login p a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 12px;
+    gap: 0.2rem;
+}
+
+header .login {
+    padding-left: 60px;
+}
+
+header .login p:hover {
+    color: #006aff;
+}
+
+.header-bottom {
+    width: 100%;
+    border-top: 1px solid rgba(210, 207, 207, 0.677);
+}
+.header-bottom a {
+    font-size: 14px;
+}
+
+.header-bottom .hed-container a:hover {
+    color: #006aff;
+}
+
+.header-bottom .hed-container {
+    display: flex;
+    align-items: center;
+    padding-top: 13px;
+    padding-bottom: 13px;
+    font-size: 16.5px;
+    justify-content: space-between;
+}
+.conteiner-centr {
+    width: 89% !important;
+    padding-top: 150px;
+    margin: 0 auto;
+}
+.cards1 {
+    padding: 40px;
+    background-color: #006aff;
+}
